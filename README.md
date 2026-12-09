@@ -24,7 +24,8 @@ This project focuses on analysing bank transactions to understand transaction pa
 
 ## Dashboard Preview
 Screenshots will be added here.
-![Fraud Analytics Dashboard](04_Screenshots/PowerBi_Screenshots/Fraud_Analytics_Dashboard.png)
+![Fraud Analytics Dashboard](https://github.com/Nandu6103/FinTech-Bank-Fraud-Analytics/blob/main/04_Screenshots/Fraud_Analytics_Dashboard.png)
+
 
 ## Key Note
 This project is intended for learning and portfolio demonstration. Findings are based on the dataset used and should not be interpreted as proof of actual financial fraud.
